@@ -8,7 +8,7 @@ class LCB_CustomMessages_Adminhtml_CustomMessages_NotificationsController extend
     /**
      * @inheritDoc
      */
-    public const ADMIN_RESOURCE = 'lcb_custom_messages';
+    public const ADMIN_RESOURCE = 'cms/lcb_custom_messages';
 
     /**
      * Show logs grid

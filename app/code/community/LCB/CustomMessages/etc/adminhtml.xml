@@ -15,6 +15,13 @@
         <resources>
             <admin>
                 <children>
+                    <cms>
+                        <children>
+                            <lcb_custom_messages translate="title" module="lcb_custom_messages">
+                                <title>Notifications</title>
+                            </lcb_custom_messages>
+                        </children>
+                    </cms>
                     <system>
                         <children>
                             <config>
